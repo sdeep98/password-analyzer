@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Analyzer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Hero Section -->
+
+        <section class="hero-section">
+
+            <h1>Password Analyzer</h1>
+
+            <p>
+                Analyze password strength, entropy and security risks.
+            </p>
+
+        </section>
+
+        <!-- Password Analyzer -->
+
+        <section class="glass-card">
+
+            <h2>Password Strength Analyzer</h2>
+
+            <div class="password-container">
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Enter your password">
+
+                <button id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+            <div class="button-group">
+
+                <button
+                    id="analyzeBtn"
+                    class="primary-btn">
+
+                    Analyze Password
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Strength Meter -->
+
+        <section class="glass-card">
+
+            <h2>Password Strength</h2>
+
+            <div class="meter-background">
+
+                <div id="strengthBar"></div>
+
+            </div>
+
+            <h3 id="strengthText">
+                Not Analyzed Yet
+            </h3>
+
+        </section>
+
+        <!-- Stats -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <h3>Score</h3>
+
+                <p id="scoreValue">
+                    0 / 100
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Entropy</h3>
+
+                <p id="entropyValue">
+                    0 Bits
+                </p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Crack Time</h3>
+
+                <p id="crackTimeValue">
+                    Unknown
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Security Checks -->
+
+        <section class="glass-card">
+
+            <h2>Security Checks</h2>
+
+            <div class="checks-grid">
+
+                <div
+                    class="check-item"
+                    id="lengthCheck">
+
+                    Length
+
+                </div>
+
+                <div
+                    class="check-item"
+                    id="uppercaseCheck">
+
+                    Uppercase
+
+                </div>
+
+                <div
+                    class="check-item"
+                    id="lowercaseCheck">
+
+                    Lowercase
+
+                </div>
+
+                <div
+                    class="check-item"
+                    id="numberCheck">
+
+                    Numbers
+
+                </div>
+
+                <div
+                    class="check-item"
+                    id="symbolCheck">
+
+                    Symbols
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Threat Detection -->
+
+        <section class="glass-card">
+
+            <h2>Threat Detection</h2>
+
+            <div id="threatOutput">
+
+                No threats detected.
+
+            </div>
+
+        </section>
+
+        <!-- Recommendations -->
+
+        <section class="glass-card">
+
+            <h2>Recommendations</h2>
+
+            <ul id="recommendationList">
+
+                <li>
+                    Enter a password and click Analyze Password.
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="js/analyzer.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

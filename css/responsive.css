@@ -1,0 +1,158 @@
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 992px) {
+
+    .container {
+        max-width: 100%;
+        padding: 40px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checks-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 30px 16px;
+    }
+
+    .hero-section {
+        margin-bottom: 30px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.9rem;
+    }
+
+    .hero-section p {
+        font-size: 0.95rem;
+    }
+
+    .password-container {
+        flex-direction: column;
+    }
+
+    .password-container button {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .export-buttons {
+        flex-direction: column;
+    }
+
+    .export-buttons button {
+        width: 100%;
+    }
+
+    .glass-card {
+        padding: 20px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .hero-section h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-section p {
+        font-size: 0.9rem;
+    }
+
+    .glass-card h2 {
+        font-size: 1rem;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .stat-card p {
+        font-size: 1.1rem;
+    }
+
+    .password-container input {
+        font-size: 0.95rem;
+        padding: 12px;
+    }
+
+    .primary-btn {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+
+    .export-buttons button {
+        padding: 12px;
+    }
+
+}
+
+/* =========================
+   LARGE DISPLAYS
+========================= */
+
+@media (min-width: 1440px) {
+
+    .container {
+        max-width: 1000px;
+    }
+
+}
+
+/* =========================
+   4K DISPLAYS
+========================= */
+
+@media (min-width: 2560px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+    .hero-section h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero-section p {
+        font-size: 1.2rem;
+    }
+
+    .glass-card {
+        padding: 32px;
+    }
+
+    .stat-card p {
+        font-size: 1.6rem;
+    }
+
+}

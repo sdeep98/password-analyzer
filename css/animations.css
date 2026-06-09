@@ -1,0 +1,166 @@
+/* =========================
+   FADE IN
+========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+body {
+    animation: fadeIn .4s ease;
+}
+
+/* =========================
+   CARD APPEAR
+========================= */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.glass-card {
+    animation: slideUp .4s ease;
+}
+
+/* =========================
+   CARD HOVER
+========================= */
+
+.glass-card {
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.glass-card:hover {
+
+    transform: translateY(-2px);
+
+    border-color: #3b4a70;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,.25);
+}
+
+/* =========================
+   BUTTON ANIMATION
+========================= */
+
+.primary-btn,
+.export-buttons button,
+.password-container button {
+
+    transition:
+        background .2s ease,
+        transform .2s ease;
+}
+
+.primary-btn:hover,
+.export-buttons button:hover,
+.password-container button:hover {
+
+    transform: translateY(-1px);
+}
+
+.primary-btn:active,
+.export-buttons button:active,
+.password-container button:active {
+
+    transform: translateY(0);
+}
+
+/* =========================
+   INPUT FOCUS
+========================= */
+
+.password-container input {
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.password-container input:focus {
+
+    box-shadow:
+        0 0 0 3px rgba(79,209,197,.15);
+}
+
+/* =========================
+   STRENGTH BAR
+========================= */
+
+#strengthBar {
+
+    transition:
+        width .5s ease,
+        background .3s ease;
+}
+
+/* =========================
+   SECURITY CHECKS
+========================= */
+
+.check-item {
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+.check-item:hover {
+
+    transform: translateY(-1px);
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+
+.stat-card {
+
+    transition:
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+.stat-card:hover {
+
+    transform: translateY(-2px);
+
+    border-color: #3b4a70;
+}
+
+/* =========================
+   THREAT BOX
+========================= */
+
+#threatOutput {
+
+    transition:
+        border-color .3s ease;
+}
+
+/* =========================
+   RECOMMENDATIONS
+========================= */
+
+#recommendationList li {
+
+    animation: slideUp .3s ease;
+}
